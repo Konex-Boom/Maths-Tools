@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { BarChart3 } from 'lucide-react';
 import { calculateStatistics } from '../utils/mathUtils';
 
 export const StatisticsSection: React.FC = () => {
@@ -43,8 +44,11 @@ export const StatisticsSection: React.FC = () => {
     <div className="space-y-6">
       {/* Entrée des données */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          📊 Analyse statistique
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <BarChart3 className="w-5 h-5 text-white" />
+          </span>
+          Analyse statistique
         </h2>
         
         <div>

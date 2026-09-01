@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Ruler, Scale, Thermometer, Binary } from 'lucide-react';
 import { lengthUnits, massUnits, convertUnit, convertTemperature } from '../utils/conversionUtils';
 import { numberBaseConversions } from '../utils/conversionUtils';
 
@@ -46,20 +47,22 @@ export const ConversionsSection: React.FC = () => {
           hex: numberBaseConversions.decimalToHex(num),
           decimal: value
         };
-      case 'binary':
+      case 'binary': {
         const decimal = numberBaseConversions.binaryToDecimal(value);
         return {
           binary: value,
           hex: numberBaseConversions.decimalToHex(decimal),
           decimal: decimal.toString()
         };
-      case 'hex':
+      }
+      case 'hex': {
         const decimalFromHex = numberBaseConversions.hexToDecimal(value);
         return {
           binary: numberBaseConversions.decimalToBinary(decimalFromHex),
           hex: value,
           decimal: decimalFromHex.toString()
         };
+      }
       default:
         return { binary: '', hex: '', decimal: '' };
     }
@@ -71,8 +74,11 @@ export const ConversionsSection: React.FC = () => {
     <div className="space-y-6">
       {/* Conversions d'unités - Longueur */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          📏 Conversion de longueur
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Ruler className="w-5 h-5 text-white" />
+          </span>
+          Conversion de longueur
         </h2>
         
         <div className="grid md:grid-cols-3 gap-4 items-end">
@@ -124,8 +130,11 @@ export const ConversionsSection: React.FC = () => {
 
       {/* Conversions d'unités - Masse */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          ⚖️ Conversion de masse
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Scale className="w-5 h-5 text-white" />
+          </span>
+          Conversion de masse
         </h2>
         
         <div className="grid md:grid-cols-3 gap-4 items-end">
@@ -177,8 +186,11 @@ export const ConversionsSection: React.FC = () => {
 
       {/* Conversion de température */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🌡️ Conversion de température
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Thermometer className="w-5 h-5 text-white" />
+          </span>
+          Conversion de température
         </h2>
         
         <div className="grid md:grid-cols-3 gap-4 items-end">
@@ -230,8 +242,11 @@ export const ConversionsSection: React.FC = () => {
 
       {/* Conversion de bases numériques */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🔢 Conversion de bases numériques
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Binary className="w-5 h-5 text-white" />
+          </span>
+          Conversion de bases numériques
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { FunctionSquare, Grid3x3, LayoutGrid } from 'lucide-react';
 import { solveQuadratic, solveLinearSystem2x2, solveLinearSystem3x3 } from '../utils/mathUtils';
 import type { QuadraticEquation, LinearSystem2x2, LinearSystem3x3 } from '../types/mathTypes';
 
@@ -22,8 +23,11 @@ export const AlgebraSection: React.FC = () => {
     <div className="space-y-6">
       {/* Équations du 2nd degré */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          📐 Équations du 2nd degré
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <FunctionSquare className="w-5 h-5 text-white" />
+          </span>
+          Équations du 2nd degré
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">
@@ -103,8 +107,11 @@ export const AlgebraSection: React.FC = () => {
 
       {/* Systèmes linéaires 2x2 */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🔢 Système linéaire 2×2
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Grid3x3 className="w-5 h-5 text-white" />
+          </span>
+          Système linéaire 2×2
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">
@@ -177,8 +184,11 @@ export const AlgebraSection: React.FC = () => {
 
       {/* Systèmes linéaires 3x3 */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🔢 Système linéaire 3×3
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <LayoutGrid className="w-5 h-5 text-white" />
+          </span>
+          Système linéaire 3×3
         </h2>
         
         <div className="grid lg:grid-cols-2 gap-6">

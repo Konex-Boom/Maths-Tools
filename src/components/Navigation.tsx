@@ -18,26 +18,26 @@ const tabs = [
 
 export const Navigation: React.FC<NavigationProps> = ({ activeTab, onTabChange }) => {
   return (
-    <nav className="bg-white shadow-lg rounded-lg p-4 mb-6">
-      <div className="flex flex-wrap gap-2">
-        {tabs.map((tab) => {
-          const Icon = tab.icon;
-          return (
-            <button
-              key={tab.id}
-              onClick={() => onTabChange(tab.id)}
-              className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all duration-200 ${
-                activeTab === tab.id
-                  ? 'bg-blue-600 text-white shadow-md'
-                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200 hover:shadow-sm'
-              }`}
-            >
-              <Icon size={18} />
-              <span className="hidden sm:inline">{tab.label}</span>
-            </button>
-          );
-        })}
-      </div>
+    <nav className="flex flex-row lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible">
+      {tabs.map((tab) => {
+        const Icon = tab.icon;
+        const isActive = activeTab === tab.id;
+        return (
+          <button
+            key={tab.id}
+            onClick={() => onTabChange(tab.id)}
+            className={`flex items-center gap-3 px-4 py-2.5 rounded-lg font-medium whitespace-nowrap transition-all duration-200 ${
+              isActive
+                ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg shadow-blue-600/20'
+                : 'text-gray-400 hover:text-white hover:bg-white/5'
+            }`}
+          >
+            <Icon size={20} className={isActive ? 'text-white' : 'text-gray-500'} />
+            <span>{tab.label}</span>
+            {isActive && <span className="ml-auto hidden lg:block w-1.5 h-1.5 rounded-full bg-white" />}
+          </button>
+        );
+      })}
     </nav>
   );
 };

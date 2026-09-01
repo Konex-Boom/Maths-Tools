@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Brain, Infinity as InfinityIcon, TrendingUp } from 'lucide-react';
 import { generateFibonacci, generateArithmeticSequence } from '../utils/mathUtils';
 
 export const BonusSection: React.FC = () => {
@@ -58,8 +59,11 @@ export const BonusSection: React.FC = () => {
     <div className="space-y-6">
       {/* Quiz de calcul mental */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🎯 Quiz de calcul mental
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Brain className="w-5 h-5 text-white" />
+          </span>
+          Quiz de calcul mental
         </h2>
         
         {currentQuestion < quiz.length ? (
@@ -118,8 +122,11 @@ export const BonusSection: React.FC = () => {
 
       {/* Suite de Fibonacci */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🌀 Suite de Fibonacci
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <InfinityIcon className="w-5 h-5 text-white" />
+          </span>
+          Suite de Fibonacci
         </h2>
         
         <div className="space-y-4">
@@ -154,8 +161,11 @@ export const BonusSection: React.FC = () => {
 
       {/* Suite arithmétique */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          📈 Suite arithmétique
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <TrendingUp className="w-5 h-5 text-white" />
+          </span>
+          Suite arithmétique
         </h2>
         
         <div className="space-y-4">

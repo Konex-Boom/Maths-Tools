@@ -4,7 +4,7 @@ export const solveQuadratic = (eq: QuadraticEquation): QuadraticSolution => {
   const { a, b, c } = eq;
   const discriminant = b * b - 4 * a * c;
   
-  let roots: { real: number[]; complex: { real: number; imaginary: number }[] } = {
+  const roots: { real: number[]; complex: { real: number; imaginary: number }[] } = {
     real: [],
     complex: []
   };

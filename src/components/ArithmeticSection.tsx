@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Repeat, Zap, Target } from 'lucide-react';
 import { isPrime, primeFactorization } from '../utils/mathUtils';
 import { numberBaseConversions } from '../utils/conversionUtils';
 
@@ -15,8 +16,11 @@ export const ArithmeticSection: React.FC = () => {
     <div className="space-y-6">
       {/* Conversions de base */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🔄 Conversions de base
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Repeat className="w-5 h-5 text-white" />
+          </span>
+          Conversions de base
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">
@@ -47,8 +51,11 @@ export const ArithmeticSection: React.FC = () => {
 
       {/* Opérations binaires */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          ⚡ Opérations binaires
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Zap className="w-5 h-5 text-white" />
+          </span>
+          Opérations binaires
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">
@@ -106,8 +113,11 @@ export const ArithmeticSection: React.FC = () => {
 
       {/* Nombres premiers */}
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🎯 Nombres premiers
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Target className="w-5 h-5 text-white" />
+          </span>
+          Nombres premiers
         </h2>
         
         <div className="grid md:grid-cols-2 gap-6">

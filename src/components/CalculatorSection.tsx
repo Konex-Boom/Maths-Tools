@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Calculator } from 'lucide-react';
 
 export const CalculatorSection: React.FC = () => {
   const [display, setDisplay] = useState('0');
@@ -117,8 +118,11 @@ export const CalculatorSection: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto">
       <div className="bg-white rounded-lg shadow-lg p-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
-          🧮 Calculatrice scientifique
+        <h2 className="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-3">
+          <span className="bg-gradient-to-br from-blue-600 to-purple-600 p-2 rounded-lg">
+            <Calculator className="w-5 h-5 text-white" />
+          </span>
+          Calculatrice scientifique
         </h2>
         
         <div className="grid lg:grid-cols-2 gap-6">
