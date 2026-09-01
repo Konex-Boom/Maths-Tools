@@ -29,10 +29,4 @@ npm run preview  # prévisualisation du build
 npm run deploy   # publication sur GitHub Pages
 ```
 
-## 🚀 Déploiement
 
-Le projet est configuré pour être publié sur **GitHub Pages** via la commande `npm run deploy`.
-
----
-
-Projet réalisé dans le cadre d'un portfolio personnel. Interface intuitive, entièrement fonctionnelle et responsive.
